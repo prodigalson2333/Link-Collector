@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36970336/README.md)
 <p align="center">
   <img src="icons/icon-256.png" width="100" height="100" alt="Link Collector logo">
 </p>

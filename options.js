@@ -1,3 +1,4 @@
+document.getElementById('version').textContent = 'v' + chrome.runtime.getManifest().version;
 const $ = id => document.getElementById(id);
 let currentHandle, statusTimer, fileBusy=false, siteBusy=false;
 function status(msg,error=false) {
